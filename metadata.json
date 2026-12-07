@@ -1,0 +1,8 @@
+{
+  "name": "DR SK IMRAN — Dental Clinic",
+  "description": "Complete dental care and patient-focused dental consultation with DR SK IMRAN (ডিআর এসকে ইমরান) at Santoshpur, Kolkata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
